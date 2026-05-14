@@ -1,0 +1,12 @@
+.carousel img {
+    height: 250px;
+
+    object-fit: cover;
+}
+body {
+    background: linear-gradient(135deg, #00c2c7, #0077b6);
+
+    color: black;
+
+    font-family: 'Segoe UI', tahoma, sans-serif;
+}
